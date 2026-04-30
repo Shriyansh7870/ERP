@@ -270,7 +270,7 @@ export default function DashboardPage() {
                   <Tooltip
                     contentStyle={{ borderRadius: "10px", border: "none", boxShadow: "0 4px 20px rgba(0,0,0,0.08)", fontSize: "13px" }}
                     cursor={{ fill: "rgba(59, 130, 246, 0.05)" }}
-                    formatter={(value: number, name: string) => [value, "Students"]}
+                    formatter={(value) => [value, "Students"]}
                   />
                   <Bar dataKey="count" fill="url(#blueGradient)" radius={[6, 6, 0, 0]} />
                   <defs>
